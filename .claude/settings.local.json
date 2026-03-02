@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install --save-dev nspell dictionary-pt)",
+      "Bash(node -e \"const nspell = require\\(''nspell''\\); const dict = require\\(''dictionary-pt''\\); dict\\(function\\(err, d\\) { if\\(err\\) { console.error\\(err\\); return; } const spell = nspell\\(d\\); console.log\\(''família:'', spell.correct\\(''família''\\)\\); console.log\\(''famíli:'', spell.correct\\(''famíli''\\)\\); console.log\\(''perto:'', spell.correct\\(''perto''\\)\\); console.log\\(''per:'', spell.correct\\(''per''\\)\\); console.log\\(''tempos:'', spell.correct\\(''tempos''\\)\\); console.log\\(''tempo:'', spell.correct\\(''tempo''\\)\\); }\\)\")",
+      "Bash(node scripts/parse-catechism.mjs)",
+      "Bash(node -e \":*)"
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Faith Journey Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Lato:wght@300;400;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --bg-cream: #FDFBF7;
+            --primary-gold: #C6A87C;
+            --primary-gold-dark: #A68A5E;
+            --text-charcoal: #2C2C2C;
+            --text-secondary: #595959;
+            --accent-soft-gold: #F2E8D5;
+            --nav-bg: #FFFFFF;
+        }
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--text-charcoal);
+        }
+        h1, h2, h3, .serif-title {
+            font-family: 'Cinzel', serif;
+        }
+        .verse-text {
+            font-family: 'Playfair Display', serif;
+        }
+        .path-node {
+            transition: transform 0.2s ease;
+        }
+        .path-node:active {
+            transform: scale(0.95);
+        }.candle-flame {
+            filter: drop-shadow(0 0 4px #FDB813) drop-shadow(0 0 8px #F59E0B);
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #C6A87C 0%, #8E7348 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="h-screen flex flex-col overflow-hidden max-w-md mx-auto shadow-2xl relative">
+<header class="pt-12 pb-4 px-6 bg-[var(--bg-cream)] z-20 sticky top-0 shadow-sm border-b border-[var(--accent-soft-gold)]">
+<div class="flex justify-between items-center mb-4">
+<div class="flex items-center space-x-2 bg-white px-3 py-1.5 rounded-full shadow-sm border border-[var(--accent-soft-gold)]">
+<span class="material-symbols-outlined candle-flame text-amber-500 text-[20px]" style="font-variation-settings: 'FILL' 1;">
+                    mode_heat
+                </span>
+<span class="text-sm font-bold text-[var(--text-charcoal)]">12 Days</span>
+</div>
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[var(--primary-gold)] text-[22px]" style="font-variation-settings: 'FILL' 1;">
+                    diamond
+                </span>
+<span class="text-sm font-bold text-[var(--primary-gold-dark)]">450</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-xs font-semibold tracking-wide uppercase text-[var(--text-secondary)]">
+<span>Level 3: Disciple</span>
+<span>340 / 500 XP</span>
+</div>
+<div class="h-2 w-full bg-[var(--accent-soft-gold)] rounded-full overflow-hidden">
+<div class="h-full bg-[var(--primary-gold)] w-[68%] rounded-full shadow-[0_0_10px_rgba(198,168,124,0.4)]"></div>
+</div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto no-scrollbar relative bg-[url('https://images.unsplash.com/photo-1529329736209-4089c7d0139b?q=80&amp;w=2600&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3')] bg-fixed bg-cover">
+<div class="absolute inset-0 bg-[var(--bg-cream)]/95 pointer-events-none"></div>
+<div class="relative z-10 py-8 pb-32 px-6 flex flex-col items-center space-y-8">
+<div class="text-center mb-4">
+<h2 class="text-lg font-bold text-[var(--primary-gold-dark)] tracking-widest uppercase">Unit 1</h2>
+<h1 class="text-2xl font-bold serif-title text-[var(--text-charcoal)]">Foundations of Faith</h1>
+<p class="text-xs text-[var(--text-secondary)] mt-1 max-w-[200px] mx-auto leading-relaxed">Begin your journey into the sacred mysteries.</p>
+</div>
+<div class="relative w-full max-w-[280px] flex flex-col items-center space-y-10">
+<svg class="absolute top-6 left-0 w-full h-[90%] -z-10 pointer-events-none opacity-40" preserveAspectRatio="none" viewBox="0 0 100 400">
+<path d="M50,0 C20,50 20,100 50,130 C80,160 80,210 50,240 C20,270 20,320 50,350" fill="none" stroke="#C6A87C" stroke-dasharray="5,5" stroke-width="2"></path>
+</svg>
+<button class="path-node group relative flex flex-col items-center">
+<div class="w-16 h-16 rounded-full bg-[var(--primary-gold)] shadow-lg shadow-[var(--primary-gold)]/30 flex items-center justify-center border-4 border-white relative overflow-hidden">
+<span class="material-symbols-outlined text-white text-[32px]" style="font-variation-settings: 'FILL' 1;">
+                            church
+                        </span>
+<div class="absolute inset-0 bg-black/10 flex items-end justify-center pb-1">
+<span class="material-symbols-outlined text-white text-sm">check_small</span>
+</div>
+</div>
+<div class="absolute top-full mt-3 bg-white px-3 py-1.5 rounded-lg shadow-md border border-[var(--accent-soft-gold)] whitespace-nowrap">
+<span class="text-xs font-bold text-[var(--text-charcoal)] uppercase tracking-wide">The Creed</span>
+</div>
+</button>
+<button class="path-node group relative flex flex-col items-center ml-16">
+<div class="absolute inset-0 bg-[var(--primary-gold)]/20 rounded-full animate-ping"></div>
+<div class="w-20 h-20 rounded-full bg-white shadow-xl shadow-[var(--primary-gold)]/20 flex items-center justify-center border-[6px] border-[var(--primary-gold)] z-10">
+<span class="material-symbols-outlined text-[var(--primary-gold-dark)] text-[40px]">
+                            water_drop
+                        </span>
+</div>
+<div class="absolute top-full mt-3 bg-[var(--primary-gold)] px-4 py-2 rounded-lg shadow-lg transform -translate-y-1">
+<span class="text-sm font-bold text-white uppercase tracking-wide block text-center">Sacraments</span>
+<span class="text-[10px] text-white/80 block text-center font-normal">Lesson 2 of 5</span>
+</div>
+<div class="absolute -top-2 -right-2 bg-amber-400 rounded-full p-1 border-2 border-white shadow-sm z-20">
+<span class="material-symbols-outlined text-white text-[12px] block">star</span>
+</div>
+</button>
+<button class="path-node group relative flex flex-col items-center mr-12 opacity-80">
+<div class="w-16 h-16 rounded-full bg-[#E5E5E5] shadow-inner flex items-center justify-center border-4 border-white">
+<span class="material-symbols-outlined text-gray-400 text-[30px]">
+                            menu_book
+                        </span>
+</div>
+<div class="mt-3 text-center">
+<span class="text-xs font-semibold text-gray-400 uppercase tracking-wide">Scripture</span>
+</div>
+</button>
+<button class="path-node group relative flex flex-col items-center ml-8 opacity-70">
+<div class="w-16 h-16 rounded-full bg-[#E5E5E5] shadow-inner flex items-center justify-center border-4 border-white">
+<span class="material-symbols-outlined text-gray-400 text-[30px]">
+                            history_edu
+                        </span>
+</div>
+<div class="mt-3 text-center">
+<span class="text-xs font-semibold text-gray-400 uppercase tracking-wide">Tradition</span>
+</div>
+</button>
+<button class="path-node group relative flex flex-col items-center mt-4">
+<div class="w-14 h-14 rounded-xl bg-white shadow-md flex items-center justify-center border-2 border-[var(--accent-soft-gold)] transform rotate-45">
+<span class="material-symbols-outlined text-[var(--primary-gold)] text-[28px] transform -rotate-45" style="font-variation-settings: 'FILL' 1;">
+                            redeem
+                        </span>
+</div>
+</button>
+</div>
+<div class="w-full mt-10">
+<div class="relative bg-white p-6 rounded-2xl shadow-lg border border-[var(--accent-soft-gold)] overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl">format_quote</span>
+</div>
+<div class="flex items-center space-x-2 mb-3">
+<div class="h-px flex-1 bg-[var(--primary-gold)] opacity-30"></div>
+<h3 class="text-xs font-bold text-[var(--primary-gold-dark)] uppercase tracking-widest">Daily Bread</h3>
+<div class="h-px flex-1 bg-[var(--primary-gold)] opacity-30"></div>
+</div>
+<p class="verse-text text-xl text-center leading-relaxed text-[var(--text-charcoal)] italic mb-4">
+                        “I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life.”
+                    </p>
+<p class="text-center text-xs font-bold text-[var(--text-secondary)] uppercase tracking-wide">
+                        John 8:12
+                    </p>
+<div class="mt-4 flex justify-center">
+<button class="text-[var(--primary-gold-dark)] hover:text-[var(--primary-gold)] transition-colors">
+<span class="material-symbols-outlined text-xl">share</span>
+</button>
+</div>
+</div>
+</div>
+<div class="h-12"></div>
+</div>
+</main>
+<nav class="bg-white border-t border-[var(--accent-soft-gold)] pb-6 pt-3 px-6 fixed bottom-0 w-full max-w-md shadow-[0_-5px_15px_rgba(0,0,0,0.02)] z-30">
+<ul class="flex justify-between items-end">
+<li class="flex-1 flex justify-center">
+<a class="flex flex-col items-center space-y-1 text-[var(--primary-gold-dark)]" href="#">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1, 'wght' 500;">
+                        home_app_logo
+                    </span>
+<span class="text-[10px] font-semibold tracking-wide">Home</span>
+</a>
+</li>
+<li class="flex-1 flex justify-center">
+<a class="flex flex-col items-center space-y-1 text-gray-400 hover:text-[var(--primary-gold-dark)] transition-colors group" href="#">
+<span class="material-symbols-outlined text-[26px] group-hover:scale-110 transition-transform">
+                        auto_stories
+                    </span>
+<span class="text-[10px] font-medium tracking-wide">Bible</span>
+</a>
+</li>
+<li class="flex-1 flex justify-center">
+<a class="flex flex-col items-center space-y-1 text-gray-400 hover:text-[var(--primary-gold-dark)] transition-colors group" href="#">
+<span class="material-symbols-outlined text-[26px] group-hover:scale-110 transition-transform">
+                        account_balance
+                    </span>
+<span class="text-[10px] font-medium tracking-wide">Learn</span>
+</a>
+</li>
+<li class="flex-1 flex justify-center">
+<a class="flex flex-col items-center space-y-1 text-gray-400 hover:text-[var(--primary-gold-dark)] transition-colors group" href="#">
+<span class="material-symbols-outlined text-[26px] group-hover:scale-110 transition-transform">
+                        person
+                    </span>
+<span class="text-[10px] font-medium tracking-wide">Profile</span>
+</a>
+</li>
+</ul>
+</nav>
+
+</body></html>
