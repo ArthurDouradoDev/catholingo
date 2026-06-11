@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Catholingo 🕯️
 
-## Getting Started
+Plataforma gamificada de formação católica (MVP). Funde dois modos de estudo:
 
-First, run the development server:
+- **Modo Gamificado**: trilhas com lições de 5–10 min — leitura de parágrafos
+  reais do Catecismo, "Conexões Sagradas" (versículo + voz dos Santos sobre o
+  mesmo tema) e quiz com pombas (vidas), velas (streak diário), XP e conquistas.
+- **Modo Clássico**: leitura contínua do Catecismo da Igreja Católica integral
+  (§1–§2865), com busca e salto direto para qualquer parágrafo, em `/leitura`.
+
+Visão completa em `resumo_ideia.md` e organização técnica em `idea.md`.
+
+## Rodando
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # build de produção (Turbopack)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+O progresso do usuário fica em `localStorage` (sem backend no MVP).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Pipeline de conteúdo (nunca editar JSON gerado à mão)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+node scripts/parse-catechism.mjs   # catecism.txt -> src/data/catechism.json
+node scripts/build-lessons.mjs     # fontes curadas -> src/data/lessonContent.json
+```
 
-## Learn More
+- `scripts/lesson-sources.mjs` — curadoria por lição: quais §§ do CIC entram,
+  correções pontuais de OCR, versículos e citações de santos (as conexões).
+- `scripts/build-lessons.mjs` — valida os §§ contra o catechism.json, limpa o
+  texto e gera o conteúdo de leitura consumido pelo app.
 
-To learn more about Next.js, take a look at the following resources:
+## Estrutura
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+src/
+  app/            rotas: / (trilha ativa), /trilhas, /trilha/[id],
+                  /licao/[id] (imersiva), /leitura (Catecismo), /perfil
+  components/     Navbar, StatsHeader, TrailPath, TrailCard, Badge,
+                  LessonClient (leitura -> conexões -> quiz -> conclusão),
+                  ParallaxBackground
+  data/           catechism.json (gerado), lessonContent.json (gerado),
+                  lessons.ts, trails.ts, exercises.ts, verses.ts, content.ts
+  lib/            game.ts (lógica pura), UserProvider.tsx (localStorage),
+                  catechism.ts (leitor, server-only), derive.ts
+scripts/          parsers e geradores de conteúdo
+stitch/           mockups de referência visual
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Decisões e histórico em `MEMORY.md`; falhas e lições em `ERRORS.md`.

@@ -4,7 +4,21 @@
       "Bash(npm install --save-dev nspell dictionary-pt)",
       "Bash(node -e \"const nspell = require\\(''nspell''\\); const dict = require\\(''dictionary-pt''\\); dict\\(function\\(err, d\\) { if\\(err\\) { console.error\\(err\\); return; } const spell = nspell\\(d\\); console.log\\(''família:'', spell.correct\\(''família''\\)\\); console.log\\(''famíli:'', spell.correct\\(''famíli''\\)\\); console.log\\(''perto:'', spell.correct\\(''perto''\\)\\); console.log\\(''per:'', spell.correct\\(''per''\\)\\); console.log\\(''tempos:'', spell.correct\\(''tempos''\\)\\); console.log\\(''tempo:'', spell.correct\\(''tempo''\\)\\); }\\)\")",
       "Bash(node scripts/parse-catechism.mjs)",
-      "Bash(node -e \":*)"
+      "Bash(node -e \":*)",
+      "Bash(node -e \"const d=require\\('c:/Users/arthu/Desktop/Projetos/Catholingo/src/data/catechism.json'\\); console.log\\('total',d.length\\); console.log\\(JSON.stringify\\(d.slice\\(0,3\\),null,1\\)\\); console.log\\(JSON.stringify\\(d.filter\\(r=>r.type==='catechism_heading'\\).slice\\(0,5\\),null,1\\)\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(node scripts/build-lessons.mjs)",
+      "Bash(rm -rf src/app/trails src/app/trail src/app/lesson src/app/profile)",
+      "Bash(rm -f src/components/XPBar.tsx src/components/StreakCard.tsx src/components/LessonNode.tsx src/components/ProgressBar.tsx src/data/user.ts)",
+      "Bash(npm run *)",
+      "Bash(npx eslint *)",
+      "Bash(npx next *)",
+      "Bash(curl -s \"http://localhost:3456/leitura?q=eucaristia\")",
+      "Bash(curl -s \"http://localhost:3456/leitura?de=1066\")",
+      "Bash(curl -s \"http://localhost:3456/\")",
+      "Bash(curl -s \"http://localhost:3456/licao/fund-1\")",
+      "Bash(ls \"C:/Users/arthu/.claude/projects/c--Users-arthu-Desktop-Projetos-Catholingo/memory/\")",
+      "Read(//c/Users/arthu/.claude/projects/c--Users-arthu-Desktop-Projetos-Catholingo/memory/**)"
     ]
   }
 }

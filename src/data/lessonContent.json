@@ -1,0 +1,479 @@
+{
+  "fund-1": {
+    "steps": [
+      {
+        "title": "Dizer \"Creio\" é aderir",
+        "intro": "A fé cristã não é um sentimento vago: desde o início, a Igreja a exprimiu em fórmulas precisas, que unem todos os fiéis na mesma confissão.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §185",
+            "text": "Quem diz creio diz \"dou minha adesão àquilo que nós cremos\". A comunhão na fé precisa de uma linguagem comum da fé, normativa para todos e que una na mesma confissão de fé.",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §186",
+            "text": "Desde a origem, a Igreja apostólica exprimiu e transmitiu sua própria fé em fórmulas breves e normativas para todos. Mas já muito cedo a Igreja quis também recolher o essencial de sua fé em resumos orgânicos e articulados, destinados sobretudo aos candidatos ao Batismo: Esta síntese da fé não foi elaborada segundo as opiniões humanas mas da Escritura inteira recolheu-se o que existe de mais importante, para dar, na sua totalidade, a única doutrina da fé. E assim como a semente de mostarda contém em um pequeníssimo grão um grande número de ramos, da mesma forma este resumo da fé encerra em algumas palavras todo o conhecimento da verdadeira piedade contida no Antigo e no Novo Testamento.",
+            "author": null
+          }
+        ]
+      },
+      {
+        "title": "O Símbolo dos Apóstolos",
+        "intro": "Entre os símbolos da fé, um ocupa lugar único: o antigo credo batismal da Igreja de Roma.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §194",
+            "text": "O Símbolo dos Apóstolos, assim chamado por ser, com razão, considerado o resumo fiel da fé dos apóstolos. É o antigo símbolo batismal da Igreja de Roma. Sua grande autoridade vem do seguinte fato: \"Ele é o símbolo guardado pela Igreja Romana, aquela onde Pedro, o primeiro apóstolo, teve sua Sé e para onde ele trouxe a comum expressão de fé (sententia communis = opinião comum )\".",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §197",
+            "text": "Como no dia de nosso batismo, quando toda a nossa vida foi confiada \"a regra de doutrina\" (Rm 6,17), acolhamos o Símbolo de nossa fé que dá a vida. Recitar com fé o Credo é entrar em comunhão com Deus Pai, Filho e Espírito Santo. É também entrar em comunhão com a Igreja inteira, que nos transmite a fé e no seio da qual cremos.",
+            "author": null
+          }
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "type": "bible_verse",
+        "reference": "Rm 10,9",
+        "text": "Se confessares com tua boca que Jesus é Senhor e creres em teu coração que Deus o ressuscitou dos mortos, serás salvo."
+      },
+      {
+        "type": "saint_quote",
+        "author": "Santo Ambrósio",
+        "reference": "Explanatio Symboli",
+        "text": "Este Símbolo é o selo espiritual, a meditação do nosso coração e o guardião sempre presente; ele é, seguramente, o tesouro da nossa alma."
+      }
+    ]
+  },
+  "fund-2": {
+    "steps": [
+      {
+        "title": "O Começo e o Fim de tudo",
+        "intro": "Tudo no Credo depende do primeiro artigo: creio em Deus Pai.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §198",
+            "text": "Nossa profissão de fé começa com Deus, pois Deus é \"o Primeiro e o Último\" (Is 44,6), o Começo e o Fim de tudo. O Credo começa com Deus Pai, pois o Pai é a Primeira Pessoa Divina da Santíssima Trindade; nosso Símbolo começa pela criação do céu e da terra, porque a criação é o começo e o fundamento de todas as obras de Deus.",
+            "author": null
+          }
+        ]
+      },
+      {
+        "title": "O Todo-Poderoso que é Pai",
+        "intro": "A onipotência de Deus não é força bruta: é poder paternal, que se revela no cuidado e no perdão.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §268",
+            "text": "De todos os atributos divinos, só a onipotência de Deus é mencionada no Símbolo: confessá-la é de grande importância para nossa vida. Nós cremos que ela é universal, pois Deus que criou tudo, governa tudo e pode tudo, é também de amor, pois Deus é nosso Pai; e é misteriosa, pois somente a fé pode discerni-la, quando (a onipotência divina) \"se manifesta na fraqueza\" (2Cor 12,9).",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §270",
+            "text": "Deus é o Pai Todo-Poderoso. Sua paternidade e seu poder iluminam-se mutuamente. Com efeito, ele mostra sua onipotência paternal pela maneira como cuida de nossas necessidades, pela adoção filial que nos outorga (\"Serei para vós um pai, e sereis para mim filhos e filhas, diz o Senhor Todo-Poderoso\": 2Cor 6,18), e finalmente por sua misericórdia infinita, pois mostra seu poder no mais alto grau, perdoando livremente os pecados.",
+            "author": null
+          }
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "type": "bible_verse",
+        "reference": "Is 49,15",
+        "text": "Acaso uma mulher esquece o seu bebê, deixa de amar o filho de suas entranhas? Ainda que ela o esquecesse, eu jamais me esqueceria de ti."
+      },
+      {
+        "type": "saint_quote",
+        "author": "Santo Agostinho",
+        "reference": "Confissões, Livro I",
+        "text": "Fizeste-nos para Ti, Senhor, e inquieto está o nosso coração enquanto não repousa em Ti."
+      }
+    ]
+  },
+  "fund-3": {
+    "steps": [
+      {
+        "title": "Deus salva",
+        "intro": "Na plenitude do tempo, Deus cumpriu sua promessa: enviou o próprio Filho. O nome dele já anuncia sua missão.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §422",
+            "text": "\"Quando, porém, chegou a plenitude do tempo, enviou Deus seu Filho, nascido de uma mulher, nascido sob a Lei, para remir os que estavam sob a Lei, a fim de que recebêssemos a adoção filial\" (Gl 4,4-5). Este é \"o Evangelho de Jesus Cristo, Filho de Deus\": Deus visitou seu povo, cumpriu as promessas feitas a Abraão e à sua descendência; fê-lo para além de toda expectativa: enviou seu \"Filho bem-amado\".",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §430",
+            "text": "Jesus quer dizer, em hebraico, \"Deus salva\". No momento da Anunciação, o anjo Gabriel dá-lhe como nome próprio o nome de Jesus, que exprime ao mesmo tempo sua identidade e missão. Uma vez que \"só Deus pode perdoar os pecados\" (Mc 2,7), é Ele que, em Jesus, seu Filho eterno feito homem, \"salvará seu povo dos pecados\" (Mt 1,21). Em Jesus, portanto, Deus recapitula toda a sua história de salvação em favor dos homens.",
+            "author": null
+          }
+        ]
+      },
+      {
+        "title": "Encarnação e Mistério Pascal",
+        "intro": "O Verbo se fez carne, e a Cruz e a Ressurreição estão no centro de tudo o que a Igreja anuncia.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §461",
+            "text": "Retomando a expressão de São João (\"O Verbo se fez carne\" Jo 1,14), a Igreja denomina \"Encarnação\" o fato de o Filho de Deus ter assumido uma natureza humana para realizar nela a nossa salvação. Em um hino atestado por São Paulo, a Igreja canta o mistério da Encarnação: Tende em vós o mesmo sentimento de Cristo Jesus: Ele tinha a condição divina, e não considerou o ser igual a Deus como algo a que se apegar ciosamente. Mas esvaziou-se a si mesmo, assumiu a condição de servo, tomando a semelhança humana. E, achado em figura de homem, humilhou-se e foi obediente até a morte, e morte de cruz! (Fl 2,5-8).",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §571",
+            "text": "O mistério pascal da Cruz e da Ressurreição de Cristo está no centro da Boa Nova que os apóstolos e a Igreja, na esteira deles, devem anunciar ao mundo. O projeto salvador de Deus realizou-se \"uma vez por todas\" (Hb 9,26) pela morte redentora de seu Filho, Jesus Cristo.",
+            "author": null
+          }
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "type": "bible_verse",
+        "reference": "Jo 3,16",
+        "text": "Deus amou tanto o mundo que entregou o seu Filho único, para que todo o que nele crê não pereça, mas tenha a vida eterna."
+      },
+      {
+        "type": "saint_quote",
+        "author": "São Jerônimo",
+        "reference": "Prólogo do Comentário a Isaías",
+        "text": "Ignorar as Escrituras é ignorar o próprio Cristo."
+      }
+    ]
+  },
+  "fund-4": {
+    "steps": [
+      {
+        "title": "Aquele que nos precede",
+        "intro": "Ninguém chega a Cristo sozinho: é o Espírito Santo quem desperta a fé em nós, mesmo quando não o percebemos.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §683",
+            "text": "\"Ninguém pode dizer \"Jesus é Senhor\" a não ser no Espírito Santo\" (1Cor 12,3). \"Deus enviou a nossos corações o Espírito de seu Filho que clama: Abbá, Pai!\" (Gl 4,6). Este conhecimento de fé só é possível no Espírito Santo. Para estar em contato com Cristo, é preciso primeiro ter sido tocado pelo Espírito Santo. É ele que nos precede e suscita em nós a fé. Por nosso Batismo, primeiro sacramento da fé, a Vida, que tem sua fonte no Pai e nos é oferecida no Filho, nos é comunicada intimamente e pessoalmente pelo Espírito Santo na Igreja: O Batismo nos concede a graça do novo nascimento em Deus Pai por meio de seu Filho no Espírito Santo Pois os que têm o Espírito de Deus são conduzidos ao Verbo, isto é, ao Filho; mas o Filho os apresenta ao Pai, e o Pai lhes concede a incorruptibilidade. Portanto, sem o Espírito não é possível ver o Filho de Deus, e sem o Filho ninguém pode aproximar-se do Pai, pois o conhecimento do Pai é o Filho, e o conhecimento do Filho de Deus se faz pelo Espírito Santo.",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §687",
+            "text": "\"O que está em Deus, ninguém o conhece senão o Espírito de Deus\" (1 Cor 2,11). Ora, o Espírito que o revela nos faz conhecer Cristo, seu Verbo, sua Palavra viva, mas não se revela a si mesmo. Aquele que \"falou pelos profetas\" faz-nos ouvir a Palavra do Pai. Mas, ele mesmo, nós não o ouvimos. Só o conhecemos no momento em que nos revela o Verbo e nos dispõe a acolhê-lo na fé. O Espírito de Verdade que nos desvenda o Cristo \"não fala de si mesmo\". Tal apagamento, propriamente divino, explica por que \"o mundo não pode acolhê-lo, porque não o vê nem o conhece\", enquanto os que crêem em Cristo o conhecem, porque ele permanece com eles (Jo 14,17).",
+            "author": null
+          }
+        ]
+      },
+      {
+        "title": "Pentecostes",
+        "intro": "Cinquenta dias depois da Páscoa, o Espírito é derramado em plenitude, e a Trindade se revela inteira.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §731",
+            "text": "No dia de Pentecostes (no fim das sete semanas pascais), a Páscoa de Cristo se realiza na efusão do Espírito Santo, que é manifestado, dado e comunicado como Pessoa Divina: de sua plenitude, Cristo, Senhor, derrama em profusão o Espírito.",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §732",
+            "text": "Nesse dia é revelada plenamente a Santíssima Trindade. A partir desse dia, o Reino anunciado por Cristo está aberto aos que crêem nele; na humildade da carne e na fé, eles participam já da comunhão da Santíssima Trindade. Por sua vinda, que não cessa, o Espírito Santo faz o mundo entrar nos \"últimos tempos\", o tempo da Igreja, o Reino já recebido em herança, mas ainda não consumado: Vimos a verdadeira Luz, recebemos o Espírito celeste, encontramos a verdadeira fé: adoramos a Trindade indivisível, pois foi ela quem nos salvou.",
+            "author": null
+          }
+        ]
+      },
+      {
+        "title": "Os sete dons",
+        "intro": "A vida moral do cristão não é esforço solitário: é sustentada por disposições permanentes que o Espírito infunde.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1830",
+            "text": "A vida moral dos cristãos é sustentada pelos dons do Espírito Santo. Estes são disposições permanentes que tornam o homem dócil para seguir os impulsos do mesmo Espírito.",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1831",
+            "text": "Os sete dons do Espírito Santo são: sabedoria, inteligência, conselho, fortaleza, ciência, piedade e temor de Deus. Em plenitude, pertencem a Cristo, Filho de Davi. Completam e levam à perfeição as virtudes daqueles que os recebem. Tornam os fiéis dóceis para obedecer prontamente às inspirações divinas. Que o teu bom espírito me conduza por uma terra aplanada (Sl 143,10) Todos os que são conduzidos pelo Espírito Santo são filhos de Deus... Filhos e, portanto, herdeiros; herdeiros de Deus e co-herdeiros de Cristo (Rm 8,14.17).",
+            "author": null
+          }
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "type": "bible_verse",
+        "reference": "Jo 14,26",
+        "text": "O Paráclito, o Espírito Santo que o Pai enviará em meu nome, vos ensinará todas as coisas e vos recordará tudo o que eu vos disse."
+      },
+      {
+        "type": "saint_quote",
+        "author": "Sequência de Pentecostes",
+        "reference": "Liturgia da Igreja, séc. XIII",
+        "text": "Vinde, Espírito Santo, e enviai do céu um raio de vossa luz. Vinde, pai dos pobres; vinde, doador dos dons; vinde, luz dos corações."
+      }
+    ]
+  },
+  "fund-5": {
+    "steps": [
+      {
+        "title": "A convocação de Deus",
+        "intro": "A palavra \"Igreja\" não nasceu como nome de um prédio, mas de um povo convocado.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §751",
+            "text": "A palavra \"Igreja\" [\"ekklésia\", do grego \"ekkaléin\" \"chamar fora\"] significa \"convocação\". Designa assembléias do povo, geralmente de caráter religioso. É o termo freqüentemente usado no Antigo Testamento grego para a assembléia do povo eleito diante de Deus, sobretudo para a assembléia do Sinai, onde Israel recebeu a Lei e foi constituído por Deus como seu Povo santo. Ao denominar-se \"Igreja\", a primeira comunidade dos que criam em Cristo se reconhece herdeira dessa assembléia. Nela, Deus \"convoca\" seu Povo de todos os confins da terra. O termo \"Kyriakà\", do qual deriva \"Church\", \"Kirche\", significa \"a que pertence ao Senhor\".",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §775",
+            "text": "\"A Igreja é, em Cristo, como que o sacramento ou o sinal e instrumento da íntima união com Deus e da unidade de todo o gênero humano\". Ser o sacramento da união íntima dos homens com Deus é o primeiro objetivo da Igreja. Visto que a comunhão entre os homens está enraizada na união com Deus, a Igreja é também o sacramento da unidade do gênero humano. Nela, esta unidade já começou, pois ela congrega homens \"de toda nação, raça, povo e língua\" (Ap 7,9); ao mesmo tempo, a Igreja é \"sinal e instrumento\" da plena realização desta unidade que ainda deve vir.",
+            "author": null
+          }
+        ]
+      },
+      {
+        "title": "Una, santa, católica e apostólica",
+        "intro": "Visível e espiritual ao mesmo tempo, a Igreja carrega quatro traços essenciais que confessamos no Credo.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §779",
+            "text": "A Igreja é ao mesmo tempo visível e espiritual, sociedade hierárquica e Corpo Místico de Cristo. Ela é una, formada de um elemento humano e um elemento divino. Somente a fé pode acolher este mistério.",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §811",
+            "text": "Esta é a única Igreja de Cristo que, no Símbolo, confessamos una, santa, católica e apostólica. Esses quatro atributos, inseparavelmente ligados entre si, indicam traços essenciais da Igreja e de sua missão. A Igreja não os tem de si mesma; é Cristo que, pelo Espírito Santo, dá à sua Igreja o ser una, santa, católica e apostólica, e é também ele que a convida a realizar cada uma dessas qualidades.",
+            "author": null
+          }
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "type": "bible_verse",
+        "reference": "Mt 16,18",
+        "text": "Tu és Pedro, e sobre esta pedra edificarei a minha Igreja, e as portas do inferno não prevalecerão contra ela."
+      },
+      {
+        "type": "saint_quote",
+        "author": "Santa Joana d’Arc",
+        "reference": "Atas do processo, 1431",
+        "text": "De Jesus Cristo e da Igreja, penso que é tudo um, e que não se deve criar problema com isso."
+      }
+    ]
+  },
+  "fund-6": {
+    "steps": [
+      {
+        "title": "A morte como encontro",
+        "intro": "Para o cristão, a morte não é um muro: é uma porta. A própria liturgia o diz, com doce segurança.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1020",
+            "text": "O cristão, que une sua própria morte à de Jesus, vê a morte como um caminhar ao seu encontro e uma entrada na Vida Eterna. Depois de a Igreja, pela última vez, pronunciar as palavras de perdão da absolvição de Cristo sobre o cristão moribundo, selá-lo pela última vez com uma unção fortificadora e dar-lhe o Cristo no viático como alimento para a Viagem, diz-lhe com doce segurança estas palavras: Deixa este mundo, alma cristã, em nome do Pai Todo-Poderoso que te criou, em nome de Jesus Cristo, o Filho de Deus vivo, que sofreu por ti, em nome do Espírito Santo que foi derramado em ti. Toma teu lugar hoje na paz e fixa tua morada com Deus na santa Sião, com a Virgem Maria, a Mãe de Deus, com São José, os anjos e todos os santos de Deus. (...) Volta para junto de teu Criador, que te formou do pó da terra. Que na hora em que tua alma sair de teu corpo se apressem a teu encontro Maria, os anjos e todos os santos. (...) Que possas ver teu Redentor face a face (...).",
+            "author": null
+          }
+        ]
+      },
+      {
+        "title": "Céu e Purgatório",
+        "intro": "Os que morrem na graça de Deus vivem para sempre com Cristo; alguns precisam antes de uma purificação final.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1023",
+            "text": "Os que morrem na graça e na amizade de Deus, e que estão totalmente purificados, vivem para sempre com Cristo. São para sempre semelhantes a Deus, porque o vêem \"tal como ele é\" (1Jo 3,2), face a face (1Cor 13, 12).",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1024",
+            "text": "Essa vida perfeita com a Santíssima Trindade, essa comunhão de vida e de amor com ela, com a Virgem Maria, os anjos e todos os bem-aventurados, é denominada \"o Céu\". O Céu é o fim último e a realização das aspirações mais profundas do homem, o estado de felicidade suprema e definitiva.",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1030",
+            "text": "Os que morrem na graça e na amizade de Deus, mas não estão completamente purificados, embora tenham garantida sua salvação eterna, passam, após sua morte, por uma purificação, a fim de obter a santidade necessária para entrar na alegria do Céu.",
+            "author": null
+          }
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "type": "bible_verse",
+        "reference": "1Cor 2,9",
+        "text": "O que os olhos não viram, os ouvidos não ouviram e o coração humano jamais imaginou, foi isso que Deus preparou para aqueles que o amam."
+      },
+      {
+        "type": "saint_quote",
+        "author": "Santa Teresinha do Menino Jesus",
+        "reference": "Últimas palavras, 1897",
+        "text": "Eu não morro: entro na vida."
+      }
+    ]
+  },
+  "sacr-1": {
+    "steps": [
+      {
+        "title": "Sete sinais que dão a vida",
+        "intro": "Toda a vida litúrgica da Igreja gravita em torno de sete sacramentos, instituídos por Cristo.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1113",
+            "text": "Toda a vida litúrgica da Igreja gravita em torno do sacrifício eucarístico e dos sacramentos. Há na Igreja sete sacramentos: o Batismo, a Confirmação ou Crisma, a Eucaristia, a Penitência, a Unção dos Enfermos, a Ordem, o Matrimônio.",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1116",
+            "text": "Os sacramentos são \"forças que saem\" do corpo de Cristo, sempre vivo e vivificante; são ações do Espírito Santo Operante no corpo de Cristo, que é a Igreja; são \"as obras-primas de Deus\" na Nova e Eterna Aliança.",
+            "author": null
+          }
+        ]
+      },
+      {
+        "title": "Sinais eficazes da graça",
+        "intro": "Os sacramentos não apenas simbolizam: realizam o que significam, acompanhando cada etapa da vida cristã.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1131",
+            "text": "Os sacramentos são sinais eficazes da graça, instituídos por Cristo e confiados à Igreja, por meio dos quais nos é dispensada a vida divina. Os ritos visíveis sob os quais os sacramentos são celebrados significam e realizam as graças próprias de cada sacramento. Produzem fruto naqueles que os recebem com as disposições exigidas.",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1210",
+            "text": "Os sacramentos da nova lei foram instituídos por Cristo e são sete, a saber: o Batismo, a Confirmação, a Eucaristia, a Penitência, a Unção dos Enfermos, a Ordem e o Matrimônio. Os sete sacramentos atingem todas as etapas e todos os momentos importantes da vida do cristão: dão à vida de fé do cristão origem e crescimento, cura e missão. Nisto existe certa semelhança entre as etapas da vida natural e as da vida espiritual.",
+            "author": null
+          },
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1212",
+            "text": "Pelos sacramentos da iniciação cristã: Batismo, Confirmação e Eucaristia são lançados os fundamentos de toda vida cristã. \"A participação na natureza divina, que os homens recebem como dom mediante a graça de Cristo, apresenta certa analogia com a origem, o desenvolvimento e a sustentação da vida natural. Os fiéis, de fato, renascidos no Batismo, são fortalecidos pelo sacramento da Confirmação e, depois, nutridos com o alimento da vida eterna na Eucaristia. Assim, por efeito destes sacramentos da iniciação cristã, estão em condições de saborear cada vez mais os tesouros da vida divina e de progredir até alcançar a perfeição da caridade.\"",
+            "author": null
+          }
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "type": "bible_verse",
+        "reference": "Jo 19,34",
+        "text": "Um dos soldados abriu-lhe o lado com a lança e, imediatamente, saiu sangue e água."
+      },
+      {
+        "type": "saint_quote",
+        "author": "Santo Agostinho",
+        "reference": "Tratados sobre o Evangelho de João, 80,3",
+        "text": "Junta-se a palavra ao elemento, e nasce o sacramento."
+      }
+    ]
+  },
+  "sant-1": {
+    "steps": [
+      {
+        "title": "O filho do comerciante",
+        "intro": null,
+        "units": [
+          {
+            "type": "historical_fact",
+            "reference": "História da Igreja",
+            "text": "Francisco nasceu em Assis, na Úmbria, por volta de 1182, filho de um rico comerciante de tecidos. Jovem festeiro e sonhador, queria ser cavaleiro, até que a doença, a prisão e um encontro com um leproso viraram sua vida do avesso. Diante do crucifixo da capela de São Damião, ouviu o chamado: \"Francisco, vai e reconstrói a minha Igreja\". Renunciou publicamente à herança paterna, devolvendo ao pai até as roupas do corpo, e desposou a \"Senhora Pobreza\".",
+            "author": null
+          }
+        ]
+      },
+      {
+        "title": "O Evangelho sem reservas",
+        "intro": null,
+        "units": [
+          {
+            "type": "historical_fact",
+            "reference": "História da Igreja",
+            "text": "Em 1209, com onze companheiros, Francisco obteve do Papa Inocêncio III a aprovação oral de sua regra de vida: viver o Evangelho em pobreza radical, pregando a paz. Nascia a Ordem dos Frades Menores. Dois anos antes de morrer, no Monte Alverne, recebeu os estigmas, as chagas de Cristo, primeiro caso registrado na história da Igreja. Morreu em 1226, cantando, deitado sobre a terra nua.",
+            "author": null
+          },
+          {
+            "type": "saint_quote",
+            "reference": "Cântico das Criaturas",
+            "text": "Louvado sejas, meu Senhor, com todas as tuas criaturas, especialmente o senhor irmão Sol, que clareia o dia e com sua luz nos alumia. Louvado sejas, meu Senhor, pela irmã Lua e as estrelas, que no céu formaste claras, preciosas e belas.",
+            "author": "São Francisco de Assis"
+          }
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "type": "bible_verse",
+        "reference": "Mt 19,21",
+        "text": "Se queres ser perfeito, vai, vende os teus bens, dá o dinheiro aos pobres e terás um tesouro no céu. Depois, vem e segue-me!"
+      },
+      {
+        "type": "saint_quote",
+        "author": "São Francisco de Assis",
+        "reference": "Testamento, 1226",
+        "text": "O Senhor me deu irmãos, e ninguém me mostrava o que eu devia fazer; mas o Altíssimo mesmo me revelou que eu devia viver segundo a forma do santo Evangelho."
+      }
+    ]
+  },
+  "evang-1": {
+    "steps": [
+      {
+        "title": "No cerne da pregação de Jesus",
+        "intro": "Subindo a montanha como novo Moisés, Jesus proclama oito bem-aventuranças, o retrato do Reino.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1716",
+            "text": "As bem-aventuranças estão no cerne da pregação de Jesus. Seu anúncio retoma as promessas feitas ao povo eleito desde Abraão. Jesus as completa, ordenando-as não mais simples bem-estar gozoso na terra, mas ao Reino dos Céus: Bem-aventurados os pobres em espírito, porque deles é o Reino dos Céus. Bem-aventurados os mansos, porque herdarão a terra. Bem-aventurados os aflitos, porque serão consolados. Bem-aventurados os que têm fome e sede de justiça, porque serão saciados. Bem-aventurados os misericordiosos, porque alcançarão misericórdia. Bem-aventurados os puros de coração, porque verão a Deus. Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus. Bem-aventurados os que são perseguidos por causa da justiça, porque deles é o Reino dos Céus. Bem-aventurados sois, quando vos injuriarem e vos perseguirem e, mentindo, disserem todo o mal contra vós por causa de mim. Alegrai-vos e regozijai-vos, porque será grande a vossa recompensa nos céus (Mt 5,3-12a).",
+            "author": null
+          }
+        ]
+      },
+      {
+        "title": "O retrato de Cristo",
+        "intro": "As bem-aventuranças não são regras externas: descrevem o próprio rosto de Jesus e a vocação de quem o segue.",
+        "units": [
+          {
+            "type": "catechism_paragraph",
+            "reference": "CIC §1717",
+            "text": "As bem-aventuranças traçam a imagem de Cristo e descrevem sua caridade; exprimem a vocação dos fiéis associados à glória de sua Paixão e Ressurreição; iluminam as ações e atitudes características da vida cristã; são promessas paradoxais que sustentam a esperança nas tribulações; anunciam as bênçãos e recompensas já obscuramente adquiridas pelos discípulos; são iniciadas na vida da Virgem Maria e de todos os santos.",
+            "author": null
+          }
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "type": "bible_verse",
+        "reference": "Mt 5,14",
+        "text": "Vós sois a luz do mundo. Não se pode esconder uma cidade situada sobre um monte."
+      },
+      {
+        "type": "saint_quote",
+        "author": "Santa Teresa de Ávila",
+        "reference": "Poesias",
+        "text": "Nada te perturbe, nada te espante. Tudo passa; Deus não muda. A paciência tudo alcança. Quem a Deus tem, nada lhe falta: só Deus basta."
+      }
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Cinzel, Lato, Playfair_Display, Libre_Baskerville } from "next/font/google";
 import Navbar from "@/components/Navbar";
+import { UserProvider } from "@/lib/UserProvider";
 import "./globals.css";
 
 const inter = Inter({
@@ -36,7 +37,8 @@ const libreBaskerville = Libre_Baskerville({
 
 export const metadata: Metadata = {
   title: "Catholingo — Aprenda a Fé Católica",
-  description: "Plataforma gamificada de aprendizado da fé católica. Aprenda sobre a Bíblia, Catecismo, Santos e muito mais de forma interativa e divertida.",
+  description:
+    "Plataforma gamificada de formação católica. Estude o Catecismo, a Bíblia e a vida dos Santos em pílulas diárias, com trilhas interativas e leitura aprofundada.",
 };
 
 export default function RootLayout({
@@ -47,11 +49,18 @@ export default function RootLayout({
   return (
     <html lang="pt-BR">
       <head>
-        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+          rel="stylesheet"
+        />
       </head>
-      <body className={`${inter.variable} ${cinzel.variable} ${lato.variable} ${playfair.variable} ${libreBaskerville.variable}`}>
-        {children}
-        <Navbar />
+      <body
+        className={`${inter.variable} ${cinzel.variable} ${lato.variable} ${playfair.variable} ${libreBaskerville.variable}`}
+      >
+        <UserProvider>
+          {children}
+          <Navbar />
+        </UserProvider>
       </body>
     </html>
   );
